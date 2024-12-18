@@ -1,5 +1,7 @@
 # Simple Traceroute Tool Wiki
 
+(https://github.com/Durionleponey/DevII/blob/main/traceroute/main.py)
+
 ## Contexte et Clarifications
 
 Ce projet a été développé dans le cadre d'un besoin interne pour effectuer des diagnostics réseau rapides et efficaces. L'outil **Simple Traceroute** permet de tracer le chemin des paquets IP vers une cible spécifique en affichant uniquement les adresses IP des différents sauts du réseau. Conçu en Python, ce script est léger et facile à utiliser, sans interface graphique, ce qui le rend idéal pour une utilisation en ligne de commande au sein de petites équipes ou pour des projets personnels.
